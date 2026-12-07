@@ -1,14 +1,12 @@
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int x;
-    double y;
 
     scanf("%d", &x);
 
-    y = 1.0 / (x + 100);
-
-    printf("%.15f\n", y);
+    printf("%.15f\n", 1.0 / (x + 100));
 
     return 0;
 }
